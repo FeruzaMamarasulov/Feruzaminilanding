@@ -1,0 +1,2 @@
+# Feruzaminilanding
+Feruza PSIXOLOG
